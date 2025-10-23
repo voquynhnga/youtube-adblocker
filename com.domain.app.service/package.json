@@ -1,0 +1,15 @@
+{
+    "name": "com.domain.app.service.main",
+    "version": "1.0.0",
+    "description": "DNS Proxy Service for blocking ads",
+    "main": "main.js",
+    "dependencies": {
+        "webos-service": "^3.0.1",
+        "dns-packet": "^5.6.0"
+    },
+    "author": "",
+    "license": "BSD",
+    "scripts": {
+        "postinstall": "patch-package"
+    }
+}

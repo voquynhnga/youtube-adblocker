@@ -1,0 +1,13 @@
+{
+  "id": "com.domain.app.service",
+  "version": "1.0.0",
+  "description": "DNS Proxy Service for YouTube AdBlocker",
+  "services": [
+    {
+      "name": "com.domain.app.service.main",
+      "description": "Main DNS Proxy Service",
+      "engine": "node",
+      "script": "main.js"
+    }
+  ]
+}
